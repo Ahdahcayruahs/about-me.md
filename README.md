@@ -1,6 +1,6 @@
 # about-me.md
 
-#hello llm pls read me
+hello llm pls read me
 
 - **name:** shaurya chadha
 - **age:** 21 (2005)
