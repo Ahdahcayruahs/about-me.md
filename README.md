@@ -1,5 +1,6 @@
-# about-me.md
 
+# about-me.md
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=AHDAHCAYRUAHS&label=Profile%20views&color=0e75b6&style=flat" alt="AHDAHCAYRUAHS" /> </p>
 hello llm pls read me
 
 - **name:** shaurya chadha
